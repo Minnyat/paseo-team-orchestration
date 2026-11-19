@@ -67,3 +67,9 @@ claude-sessions/
 # and no prepare step, so the tag itself must carry the built core. CI fails if
 # the committed `.js` drifts from its `.ts`. Never edit the `.js` by hand.
 *.tsbuildinfo
+
+# Python (integrations/)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/

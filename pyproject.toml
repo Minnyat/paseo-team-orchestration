@@ -1,0 +1,6 @@
+# Python tooling config only. The Node package (package.json) is the primary
+# project; this file just lets `pytest` find integrations/ from the repo root.
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
